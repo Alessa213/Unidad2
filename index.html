@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Blog de Baile - Alessita</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <figure class="logo">
+            <img src="img/img1.jpg" alt="Logo de bailarina elegante">
+            <figcaption>Pasión, ritmo y elegancia</figcaption>
+        </figure>
+        <h1>Mi Mundo del Baile</h1>
+        <h2>Donde cada paso cuenta una historia</h2>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#estilos">Estilos de Baile</a></li>
+            <li><a href="#beneficios">Beneficios</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <main>
+            <section id="inicio">
+                <h2>Sobre mí</h2>
+                <article>
+                    <p>¡Hola! Soy <strong>Alessita</strong>, una apasionada del <em>baile</em> desde que tengo memoria.
+                        Para mí, bailar es una forma de liberar el alma, conectar con la música y expresar emociones sin
+                        necesidad de palabras.</p>
+
+                    <p>He bailado toda mi vida. Desde niña me fascinaba descubrir distintos estilos de baile, y siempre
+                        encontraba la manera de aprenderlos por mi cuenta. Aunque disfruto de varios estilos, mi
+                        favorito es la <strong>Salsa</strong> ❤️.</p>
+
+                    <p>Durante mis dos primeros años de universidad, estuve en una academia de salsa casino, lo cual fue
+                        una experiencia increíble. Me encantaba tanto bailar salsa que participé en dos concursos.
+                        Aunque no obtuve el primer lugar, fue una de las mejores experiencias de mi vida y me enseñó
+                        mucho sobre disciplina y pasión por el baile.</p>
+
+                    <blockquote>“El baile es el lenguaje oculto del alma.” – Martha Graham</blockquote>
+                </article>
+            </section>
+        </main>
+
+
+        <section id="estilos">
+            <h2>Mis Estilos Favoritos</h2>
+            <article>
+                <h3>1. Salsa</h3>
+                <p>La salsa me hace sentir viva. El ritmo, las vueltas y la conexión con la pareja son una combinación
+                    perfecta.</p>
+            </article>
+            <article>
+                <h3>2. Bachata</h3>
+                <p>Suave, romántica y llena de sentimiento. Ideal para dejarse llevar por la música.</p>
+            </article>
+            <article>
+                <h3>3. Danza Contemporánea</h3>
+                <p>Una fusión de libertad y técnica. Aquí puedo crear historias con cada movimiento.</p>
+                <ul>
+                    <li>Expresividad corporal</li>
+                    <li>Improvisación</li>
+                    <li>Interpretación emocional</li>
+                </ul>
+            </article>
+        </section>
+
+        <section id="beneficios">
+            <h2>Beneficios del Baile</h2>
+            <article>
+                <ol>
+                    <li>Mejora tu salud física y mental.</li>
+                    <li>Fortalece la autoestima y la confianza.</li>
+                    <li>Ayuda a socializar y conocer nuevas personas.</li>
+                </ol>
+                <p>Además, bailar mejora la coordinación y libera endorfinas, las llamadas <mark>hormonas de la
+                        felicidad</mark>.</p>
+            </article>
+        </section>
+
+        <aside>
+            <h2>Dato Curioso</h2>
+            <p>¿Sabías que bailar regularmente puede aumentar tu memoria y reducir el estrés? 🩰</p>
+            <p>Conoce más en <a
+                    href="https://unamglobal.unam.mx/global_revista/bailar-mejora-la-salud-fisica-reduce-el-estres-y-fortalece-la-mente/"
+                    target="_blank">este artículo de unamglobal</a>.</p>
+        </aside>
+
+        <section id="galeria">
+            <h2>Galería</h2>
+            <figure>
+                <img src="img/img1.jpg" alt="Foto bailando salsa">
+                <figcaption>Bailando salsa con pasión.</figcaption>
+            </figure>
+            <figure>
+                <img src="img/img3.jpg" alt="Preparación de una competencia">
+                <figcaption>Momento previo de la competencia.</figcaption>
+            </figure>
+        </section>
+
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>Si te gustaría aprender a bailar o simplemente compartir tu amor por la danza, escríbeme a <a
+                    href="mailto:alessita@bailaconmigo.com">alessita@bailaconmigo.com</a>.</p>
+        </section>
+
+        <section id="experiencia">
+            <h2>Comparte tu experiencia bailando</h2>
+            <article>
+                <p>¿Tú también sientes la música recorrer tu cuerpo? 💃
+                    Cuéntame qué estilo de baile amas o cómo empezó tu pasión. ¡Me encantará leerte!</p>
+
+                <form>
+                    <label for="nombre">Nombre:</label><br>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre..." required><br><br>
+
+                    <label for="estilo">Estilo de baile favorito:</label><br>
+                    <select id="estilo" name="estilo">
+                        <option value="salsa">Salsa</option>
+                        <option value="bachata">Bachata</option>
+                        <option value="danza">Danza contemporánea</option>
+                        <option value="hiphop">Hip Hop</option>
+                        <option value="otro">Otro</option>
+                    </select><br><br>
+
+                    <label for="mensaje">Tu historia o comentario:</label><br>
+                    <textarea id="mensaje" name="mensaje" rows="5"
+                        placeholder="Escribe aquí tu historia..."></textarea><br><br>
+
+                    <button type="submit">Enviar mensaje</button>
+                </form>
+            </article>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2025 Alessita | Todos los derechos reservados</p>
+        <p>Sígueme en
+            <a href="https://www.instagram.com/vianey9112?igsh=MXF4ZXBqYXQxMG1zMA%3D%3D&utm_source=qr"
+                target="_blank">Instagram</a> o
+            <a href="https://www.facebook.com/share/17XwHHQJ5Z/?mibextid=wwXIfr" target="_blank">Facebook</a>
+        </p>
+    </footer>
+</body>
+
+</html>

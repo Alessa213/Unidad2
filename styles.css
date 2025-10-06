@@ -1,0 +1,265 @@
+/* ============================
+   Estilos Generales
+============================ */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ============================
+   Encabezado
+============================ */
+header {
+  text-align: center;
+  background: linear-gradient(to bottom, #ffe0ec, #ffffff);
+  padding: 2rem 1rem;
+  border-bottom: 3px solid #f7b6c7;
+}
+
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  color: #d66b9a;
+  margin: 0.5rem 0;
+}
+
+header h2 {
+  font-weight: 400;
+  color: #555;
+}
+
+.logo img {
+  width: 100px;
+  height: auto;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(214, 107, 154, 0.4);
+}
+
+.logo figcaption {
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 0.5rem;
+}
+
+/* ============================
+   Navegación
+============================ */
+nav {
+  background-color: #f7b6c7;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  margin: 0 1rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.8rem;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #d66b9a;
+  border-radius: 25px;
+}
+
+/* ============================
+   Secciones principales
+============================ */
+main {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+section {
+  margin-bottom: 3rem;
+}
+
+section h2 {
+  color: #d66b9a;
+  border-bottom: 2px solid #f7b6c7;
+  padding-bottom: 0.3rem;
+  font-family: 'Playfair Display', serif;
+}
+
+article h3 {
+  color: #a44c76;
+  margin-top: 1rem;
+}
+
+/* ============================
+   Listas
+============================ */
+ul, ol {
+  margin: 1rem 2rem;
+}
+
+ul li::before {
+  content: "💗 ";
+}
+
+/* ============================
+   Aside
+============================ */
+aside {
+  background-color: #ffe9f0;
+  border-left: 4px solid #d66b9a;
+  padding: 1.5rem;
+  margin: 2rem 0;
+  font-style: italic;
+}
+
+aside a {
+  color: #d66b9a;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+aside a:hover {
+  text-decoration: underline;
+}
+
+/* ============================
+   Galería
+============================ */
+figure {
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+figure img {
+  width: 90%;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+figure img:hover {
+  transform: scale(1.03);
+}
+
+figcaption {
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 0.5rem;
+}
+
+/* ============================
+   Enlaces y texto destacado
+============================ */
+a {
+  color: #d66b9a;
+}
+
+a:hover {
+  color: #a44c76;
+}
+
+mark {
+  background-color: #ffd6e7;
+  color: #000;
+  padding: 0 4px;
+  border-radius: 3px;
+}
+
+/* ============================
+   Pie de página
+============================ */
+footer {
+  background-color: #f7b6c7;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 3rem;
+}
+
+footer a {
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ============================
+   Detalles y estética adicional
+============================ */
+section::before {
+  content: "♡ ";
+  color: #f7b6c7;
+}
+
+h2::first-letter {
+  font-size: 130%;
+  color: #a44c76;
+}
+
+/* ============================
+   Sección de experiencia
+============================ */
+#experiencia {
+  background-color: #fff0f6;
+  border: 1px solid #f7b6c7;
+  border-radius: 15px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(214, 107, 154, 0.1);
+}
+
+#experiencia h2 {
+  color: #d66b9a;
+  margin-bottom: 1rem;
+}
+
+form {
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #f7b6c7;
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: #d66b9a;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 25px;
+  padding: 0.7rem 1.5rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #a44c76;
+}
